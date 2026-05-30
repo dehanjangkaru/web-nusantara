@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantai Kuta - Nahed Begete</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../assets/nahed.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <article>
+            <header>
+                <h1>Reservasi Tiket</h1>
+                <div class="meta-info">
+                    Lagi pusing sama kerjaan? Kayaknya kamu butuh healing deh. Kebetulan banget, kita lagi ada promo tiket spesial buat kamu yang butuh self-reward tanpa bikin kantong bolong.
+                </div>
+            </header>
+            </section>
+        </article>
+
+    <div class="form-grup">
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" name="fname" placeholder="Masukkan nama Lengkap"><br><br>
+    </div>
+    <div class="form-grup">
+        <label>Jenis Kelamin</label>
+        <input type="radio" name="jenis_k" id="laki" value="Laki-Laki">
+        <label for="laki">Laki-Laki</label>
+        <input type="radio" name="jenis_k" id="perempuan" value="Perempuan">
+        <label for="perempuan">Perempuan</label>
+    </div>
+
+    <div class="form-grup">
+        <label for="hp">No. Hp:</label>
+        <input type="tel" id="hp" name="hp" placeholder="0821..."><br><br>
+    </div>
+   
+
+    <div class="form-grup">
+        <label for="tanggal"> Tanggal Reservasi:</label>
+        <input type="date" name="tanggal" id="tanggal"><br><br>
+    </div>
+
+      <div class="form-grup">
+        <label for="kategori">Jumlah Tiket</label>
+        <select name="kategori" id="jumlah">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+        </select>
+    </div>
+
+     <div class="form-grup">
+        <label for="kategori">Kategori Tiket</label>
+        <select id="PilihTiket">
+            <option value="1" data-harga="2000000">VVIP</option>
+            <option value="2" data-harga="1000000">VIP</option>
+            <option value="3" data-harga="500000">BIASA AJA</option>
+        </select>
+    </div>
+
+    <div>
+        <br>
+        <p>Total Harga : <span id="totalHarga">Rp 0</span></p>
+        <br>
+    </div>
+
+
+
+      <div class="form-grup">
+        <label for="kategori">Jenis Pembyaran</label>
+        <select name="kategori" id="pembayaran">
+            <option value="1">CASH</option>
+            <option value="2">Virtual Account</option>
+            <option value="3">Transfer Bank</option>
+            <option value="4">QRIS</option>
+        </select>
+    </div>
+    <div class="next-article">
+                    <a href="thanksto.html" class="btn-link">Klik untuk pembayaran &rarr;</a>
+                    <a href="home.html" class="btn-linki" >Klik untuk membatalkan &rarr;</a>
+                </div>
+
+   
+
+        <footer>
+            &copy; 2026 Nahed Begete. All rights reserved.
+        </footer>
+    </div>
+
+
+</body>
+</html>

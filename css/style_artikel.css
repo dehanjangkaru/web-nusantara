@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.8;
+  color: #333;
+  background-color: #f4f7f6;
+  padding: 20px;
+}
+
+/* Container Utama */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Artikel */
+header {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.meta-info {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+/* Konten */
+.content img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+h2 {
+  margin-top: 30px;
+  color: #2c3e50;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+/* Quote/Kutipan */
+blockquote {
+  border-left: 5px solid #3498db;
+  padding-left: 20px;
+  font-style: italic;
+  color: #555;
+  margin: 30px 0;
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+  font-size: 0.85rem;
+  text-align: center;
+  color: #95a5a6;
+}
+
+.next-article {
+  margin-top: 40px;
+  padding: 25px;
+  background-color: #ebf5fb;
+  border-radius: 8px;
+  border: 1px dashed #3498db;
+display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+.btn-link1 {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-link1:hover {
+  background-color: #2980b9;
+  text-decoration: none;
+}
